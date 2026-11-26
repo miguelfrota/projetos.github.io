@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d1721">
+<title>ACRUX ONLINE | Cafézitos Multiverse</title>
+<style>
+:root{--bg:#0d1721;--panel:#142536;--panel2:#1a3448;--line:#31536a;--cream:#f2e6d0;--muted:#a8bdc9;--gold:#c9a45c;--blue:#65a8c8;--pink:#bd8da9;--green:#8bc6a0;--red:#d98c83}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#28506a 0,transparent 45%),var(--bg);color:var(--cream);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button,input,select{font:inherit}button{cursor:pointer;color:var(--cream);background:#23465d;border:1px solid #42677d;border-radius:12px;padding:10px 13px;transition:.18s}button:hover{background:#32627d;transform:translateY(-1px)}button:disabled{opacity:.4;cursor:not-allowed;transform:none}.wrap{max-width:1120px;margin:auto;padding:20px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}.brand h1{margin:0;color:var(--gold);letter-spacing:4px;font-size:clamp(24px,4vw,36px)}.brand p{margin:2px 0;color:var(--muted);font-size:13px}.topstats{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#122333;border:1px solid var(--line);padding:7px 11px;border-radius:999px;font-size:13px}.layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,.7fr);gap:16px}.panel{background:linear-gradient(150deg,#182e40,#101e2b);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 12px 35px #0003}.scene{min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 65%,#315a70 0,transparent 38%),linear-gradient(180deg,#172d43,#0e1b2a);border-radius:16px;border:1px solid #31536a}.stars{position:absolute;inset:0;opacity:.55;background-image:radial-gradient(#f2e6d0 1px,transparent 1px),radial-gradient(#8fc5dc 1px,transparent 1px);background-size:47px 47px,73px 73px;background-position:0 0,20px 14px}.weather{position:absolute;top:13px;left:15px;color:#b8cfdb;font-size:12px}.pet{position:relative;font-size:clamp(95px,17vw,150px);filter:drop-shadow(0 0 22px #73b6d7aa);animation:bob 3s ease-in-out infinite;user-select:none}.pet.bounce{animation:bounce .45s ease}@keyframes bob{50%{transform:translateY(-9px)}}@keyframes bounce{50%{transform:translateY(-24px) rotate(7deg)}}.petname{position:relative;font-size:22px;font-weight:750;color:var(--cream)}.mood{position:relative;color:#b9d8e6;font-size:13px}.xpbox{width:min(310px,80%);margin-top:12px;position:relative}.xptext{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}.bar{height:10px;background:#09131d;border-radius:99px;overflow:hidden;border:1px solid #29465a}.fill{height:100%;width:50%;background:linear-gradient(90deg,#397b9b,#83c9dc);border-radius:99px;transition:width .25s}.fill.gold{background:linear-gradient(90deg,#96743a,#e1c17a)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}.stat{background:#102130;border:1px solid #29475b;border-radius:13px;padding:11px}.stathead{display:flex;justify-content:space-between;font-size:12px;margin-bottom:7px}.actions{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:13px}.actions button{font-size:13px;padding:11px 5px}.tabs{display:flex;gap:7px;overflow:auto;padding:3px 0 12px;margin-bottom:5px}.tab{white-space:nowrap;background:#122333}.tab.active{background:#c9a45c;color:#182330;border-color:#e3c47d;font-weight:700}.section{display:none}.section.active{display:block}.section h2{font-size:19px;margin:2px 0 12px}.muted{color:var(--muted)}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{background:#102130;border:1px solid #2c4b60;border-radius:14px;padding:13px}.tile h3{font-size:15px;margin:0 0 5px}.tile p{font-size:12px;color:var(--muted);margin:0 0 10px}.tile .price{color:var(--gold);font-weight:700;font-size:13px}.tile button{width:100%;margin-top:8px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.mission{padding:12px 0;border-bottom:1px solid #29475b}.mission:last-child{border:0}.mission p{margin:3px 0 8px;color:var(--muted);font-size:13px}.tag{font-size:11px;color:var(--gold)}.inventory{display:flex;gap:8px;flex-wrap:wrap}.item{background:#102130;border:1px solid #2c4b60;border-radius:12px;padding:10px 12px;font-size:13px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#f2e6d0;color:#142536;padding:11px 17px;border-radius:999px;font-weight:650;box-shadow:0 8px 25px #0006;opacity:0;pointer-events:none;transition:.25s;z-index:5}.toast.show{opacity:1}.footer{text-align:center;color:#7996a8;font-size:11px;margin:18px 0}.smallbtn{padding:7px 10px;font-size:12px}.settings{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}select{background:#102130;color:var(--cream);border:1px solid var(--line);padding:9px;border-radius:10px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.actions{grid-template-columns:repeat(2,1fr)}.wrap{padding:13px}.panel{padding:14px}.scene{min-height:300px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><h1>✦ ACRUX ONLINE</h1><p>Seu pequeno universo, em constante evolução.</p></div>
+ <div class="topstats"><span class="chip">⭐ Nível <b id="topLevel">1</b></span><span class="chip">🪙 <b id="coins">30</b> estrelas</span><span class="chip">📅 Dia <b id="day">1</b></span></div>
+</header>
+<div class="layout">
+ <main class="panel">
+  <div class="scene"><div class="stars"></div><div class="weather" id="weather">🌌 Noite estrelada</div><div class="pet" id="pet">🐈‍⬛</div><div class="petname" id="petName">Acrux</div><div class="mood" id="mood">Curioso para explorar o universo!</div><div class="xpbox"><div class="xptext"><span>Experiência</span><span id="xpLabel">0 / 100 XP</span></div><div class="bar"><div class="fill gold" id="xpBar"></div></div></div></div>
+  <div class="stats">
+   <div class="stat"><div class="stathead"><span>🍗 Fome</span><b id="hungerN">80%</b></div><div class="bar"><div class="fill" id="hungerB"></div></div></div>
+   <div class="stat"><div class="stathead"><span>⚡ Energia</span><b id="energyN">80%</b></div><div class="bar"><div class="fill" id="energyB"></div></div></div>
+   <div class="stat"><div class="stathead"><span>💙 Felicidade</span><b id="happyN">80%</b></div><div class="bar"><div class="fill" id="happyB"></div></div></div>
+   <div class="stat"><div class="stathead"><span>🤝 Vínculo</span><b id="bondN">10%</b></div><div class="bar"><div class="fill" id="bondB"></div></div></div>
+  </div>
+  <div class="actions">
+   <button onclick="act('feed')">🍗 Alimentar</button><button onclick="act('play')">🎮 Brincar</button><button onclick="act('pet')">💙 Fazer carinho</button><button onclick="act('sleep')">🌙 Descansar</button>
+  </div>
+  <p class="muted" style="font-size:12px;text-align:center;margin:12px 0 0">As necessidades mudam com o tempo. Cuide do Acrux e descubra novas atividades!</p>
+ </main>
+ <aside class="panel">
+  <nav class="tabs">
+   <button class="tab active" data-tab="home">🏠 Painel</button><button class="tab" data-tab="missions">📜 Missões</button><button class="tab" data-tab="shop">🛍️ Loja</button><button class="tab" data-tab="inventory">🎒 Mochila</button><button class="tab" data-tab="world">🪐 Explorar</button><button class="tab" data-tab="profile">⚙️ Perfil</button>
+  </nav>
+  <section class="section active" id="home"><h2>Central do Acrux</h2><p class="muted" id="dailyLine">Um novo dia, uma nova descoberta.</p><div class="grid2"><div class="tile"><h3>⭐ Próximo nível</h3><p id="nextLevel">100 XP para evoluir.</p></div><div class="tile"><h3>🏆 Conquistas</h3><p id="achievementCount">0 conquistas desbloqueadas.</p></div></div><div class="tile" style="margin-top:10px"><h3>💬 Diário do Acrux</h3><p id="diary">"O céu está cheio de possibilidades."</p></div></section>
+  <section class="section" id="missions"><h2>Missões</h2><p class="muted">Complete pequenas tarefas para ganhar estrelas e XP.</p><div id="missionList"></div></section>
+  <section class="section" id="shop"><h2>Loja cósmica</h2><p class="muted">Use suas estrelas para cuidar e personalizar o Acrux.</p><div class="grid2" id="shopList"></div></section>
+  <section class="section" id="inventory"><h2>Mochila</h2><p class="muted">Itens que você encontrou ou comprou.</p><div class="inventory" id="inventoryList"></div><h2 style="margin-top:20px">Personalização</h2><div class="grid2" id="skinList"></div></section>
+  <section class="section" id="world"><h2>Mapa de exploração</h2><p class="muted">Escolha um lugar para visitar. Explorar gasta energia e pode render recompensas.</p><div class="grid2" id="worldList"></div></section>
+  <section class="section" id="profile"><h2>Perfil e sistema</h2><div class="tile"><h3 id="profileName">Acrux · Companheiro cósmico</h3><p id="profileStats">Nível 1 · 0 XP · Dia 1</p></div><div style="margin-top:12px"><label class="muted" for="nameInput">Nome do mascote</label><div class="row" style="margin-top:5px"><input id="nameInput" maxlength="18" value="Acrux" style="min-width:0;flex:1;background:#102130;color:#f2e6d0;border:1px solid #31536a;border-radius:10px;padding:10px"><button onclick="renamePet()">Salvar</button></div></div><div class="settings"><button class="smallbtn" onclick="exportSave()">⬇️ Exportar save</button><button class="smallbtn" onclick="document.getElementById('importFile').click()">⬆️ Importar save</button><button class="smallbtn" onclick="resetGame()">↻ Reiniciar jogo</button><input id="importFile" type="file" accept="application/json" hidden onchange="importSave(event)"></div><p class="muted" style="font-size:11px;margin-top:12px">Seu progresso fica salvo neste navegador. Exporte um backup antes de limpar os dados do navegador.</p></section>
+ </aside>
+</div>
+<div class="footer">ACRUX ONLINE · CAFÉZITOS MULTIVERSE<br>“Os ciclos mudam, mas a luz permanece.”</div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const fresh=()=>({name:"Acrux",hunger:80,energy:80,happy:80,bond:10,xp:0,level:1,coins:30,day:1,inventory:{},skin:"🐈‍⬛",missions:{feed:0,play:0,pet:0,explore:0},claimed:[],achievements:[],lastTick:Date.now(),lastDay:Date.now(),diary:"O céu está cheio de possibilidades.",visits:[]});
+let s;try{s={...fresh(),...JSON.parse(localStorage.getItem("acruxCompleteSave")||"{}")};}catch(e){s=fresh()}
+const clamp=n=>Math.max(0,Math.min(100,n));
+const $=id=>document.getElementById(id);
+const catalog=[
+{id:"snack",name:"Petisco lunar",emoji:"🍪",desc:"Um agrado delicioso.",price:8,type:"consumable"},
+{id:"meal",name:"Ração estelar",emoji:"🍗",desc:"Recupera bastante fome.",price:12,type:"consumable"},
+{id:"toy",name:"Bola planetária",emoji:"🪐",desc:"Um brinquedo para novas aventuras.",price:18,type:"item"},
+{id:"blanket",name:"Cobertor de nuvens",emoji:"☁️",desc:"Conforto para a hora do descanso.",price:22,type:"item"},
+{id:"star",name:"Fragmento de estrela",emoji:"✨",desc:"Uma lembrança brilhante.",price:15,type:"item"}
+];
+const skins=[{id:"cat",name:"Acrux clássico",emoji:"🐈‍⬛",price:0},{id:"white",name:"Acrux neve",emoji:"🐈",price:35},{id:"fox",name:"Acrux raposinha",emoji:"🦊",price:50},{id:"alien",name:"Acrux espacial",emoji:"👾",price:75},{id:"bear",name:"Acrux ursinho",emoji:"🐻",price:90},{id:"dragon",name:"Acrux dragão",emoji:"🐉",price:120}];
+const places=[{id:"garden",name:"Jardim das Estrelas",emoji:"🌷",desc:"Um jardim silencioso cheio de luzes.",cost:8,reward:14},{id:"beach",name:"Praia Lunar",emoji:"🌙",desc:"Ondas calmas sob um céu violeta.",cost:12,reward:20},{id:"forest",name:"Floresta Nebulosa",emoji:"🌲",desc:"Trilhas, sons e pequenas surpresas.",cost:16,reward:28},{id:"station",name:"Estação Orbital",emoji:"🛰️",desc:"Uma estação distante com vistas incríveis.",cost:22,reward:40}];
+const missions=[{id:"feed",title:"Hora do lanchinho",desc:"Alimente Acrux 2 vezes.",goal:2,reward:15,xp:20},{id:"play",title:"Diversão garantida",desc:"Brinque 2 vezes com Acrux.",goal:2,reward:18,xp:25},{id:"pet",title:"Laços cósmicos",desc:"Faça carinho 3 vezes.",goal:3,reward:20,xp:25},{id:"explore",title:"Pequeno explorador",desc:"Visite 1 lugar novo.",goal:1,reward:25,xp:30}];
+function save(){s.lastTick=Date.now();localStorage.setItem("acruxCompleteSave",JSON.stringify(s))}
+function toast(t){let el=$("toast");el.textContent=t;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2200)}
+function xp(n){s.xp+=n;while(s.xp>=s.level*100){s.xp-=s.level*100;s.level++;s.coins+=20;toast("🌟 Acrux subiu para o nível "+s.level+"! +20 estrelas");unlock("level"+s.level,"Evolução cósmica");}}
+function unlock(id,label){if(!s.achievements.includes(id)){s.achievements.push(id);toast("🏆 Conquista: "+label)}}
+function progress(id){s.missions[id]=(s.missions[id]||0)+1}
+function render(){
+$("topLevel").textContent=s.level;$("coins").textContent=s.coins;$("day").textContent=s.day;
+$("pet").textContent=s.skin;$("petName").textContent=s.name;
+let mood=s.hunger<20?"está procurando um lanchinho 🍗":s.energy<20?"precisa recarregar as energias ⚡":s.happy<25?"quer um pouco de atenção 💙":"está curtindo o universo! ✨";
+$("mood").textContent=s.name+" "+mood;
+["hunger","energy","happy","bond"].forEach(k=>{$(k+"N").textContent=Math.round(s[k])+"%";$(k+"B").style.width=s[k]+"%"});
+$("xpLabel").textContent=s.xp+" / "+s.level*100+" XP";$("xpBar").style.width=(s.xp/(s.level*100)*100)+"%";
+$("nextLevel").textContent=(s.level*100-s.xp)+" XP para evoluir.";$("achievementCount").textContent=s.achievements.length+" conquistas desbloqueadas.";
+$("diary").textContent='"'+s.diary+'"';$("profileName").textContent=s.name+" · Companheiro cósmico";$("profileStats").textContent="Nível "+s.level+" · "+s.xp+" XP · Dia "+s.day;
+$("nameInput").value=s.name;
+$("weather").textContent=["🌌 Noite estrelada","🌠 Chuva de meteoros","🌙 Brilho lunar","☄️ Céu cósmico"][(s.day-1)%4];
+renderMissions();renderShop();renderInventory();renderWorld();save();
+}
+function act(type){
+if(type==="feed"){if(s.coins<0)return;s.hunger=clamp(s.hunger+24);s.happy=clamp(s.happy+4);s.coins+=0;progress("feed");xp(10);s.diary="O petisco estava delicioso!";toast("🍗 Acrux está mais satisfeito!")}
+if(type==="play"){if(s.energy<15)return toast("Acrux precisa descansar antes de brincar.");s.happy=clamp(s.happy+18);s.energy=clamp(s.energy-14);s.hunger=clamp(s.hunger-8);s.bond=clamp(s.bond+3);progress("play");xp(15);s.diary="Hoje tivemos uma aventura divertida!";$("pet").classList.add("bounce");setTimeout(()=>$("pet").classList.remove("bounce"),500);toast("🎮 Brincadeira concluída!")}
+if(type==="pet"){s.happy=clamp(s.happy+9);s.bond=clamp(s.bond+7);progress("pet");xp(8);s.diary="Carinho é uma linguagem universal.";toast("💙 Prrrr... Acrux adorou!")}
+if(type==="sleep"){s.energy=clamp(s.energy+35);s.happy=clamp(s.happy+3);s.hunger=clamp(s.hunger-5);s.diary="Um descanso tranquilo sob as estrelas.";xp(5);toast("🌙 Acrux descansou e recuperou energia!")}
+if(s.bond>=50)unlock("bond50","Amizade brilhante");if(s.level>=5)unlock("level5","Pequena grande evolução");render();
+}
+function renderMissions(){$("missionList").innerHTML=missions.map(m=>{let n=Math.min(s.missions[m.id]||0,m.goal),done=s.claimed.includes(m.id);return `<div class="mission"><div class="row"><b>${m.title}</b><span class="tag">${n}/${m.goal}</span></div><p>${m.desc} · Recompensa: 🪙 ${m.reward} + ${m.xp} XP</p><button class="smallbtn" ${done||n<m.goal?"disabled":""} onclick="claim('${m.id}')">${done?"Concluída ✓":n>=m.goal?"Resgatar recompensa":"Em andamento"}</button></div>`}).join("")}
+function claim(id){let m=missions.find(x=>x.id===id);if(!m||s.claimed.includes(id)||(s.missions[id]||0)<m.goal)return;s.claimed.push(id);s.coins+=m.reward;xp(m.xp);toast("🎁 Missão concluída! Recompensas recebidas.");render()}
+function renderShop(){$("shopList").innerHTML=catalog.map(i=>`<div class="tile"><h3>${i.emoji} ${i.name}</h3><p>${i.desc}</p><div class="price">🪙 ${i.price}</div><button onclick="buy('${i.id}')">Comprar</button></div>`).join("")}
+function buy(id){let i=catalog.find(x=>x.id===id);if(!i)return;if(s.coins<i.price)return toast("Estrelas insuficientes!");s.coins-=i.price;s.inventory[id]=(s.inventory[id]||0)+1;toast(i.emoji+" "+i.name+" adicionado à mochila!");render()}
+function renderInventory(){let entries=Object.entries(s.inventory).filter(x=>x[1]>0);$("inventoryList").innerHTML=entries.length?entries.map(([id,n])=>{let i=catalog.find(x=>x.id===id);return `<div class="item">${i?.emoji||"📦"} ${i?.name||id} × ${n} ${i?.type==="consumable"?`<button class="smallbtn" onclick="useItem('${id}')">Usar</button>`:""}</div>`}).join(""):'<span class="muted">Sua mochila está vazia. Visite a loja ou explore!</span>';
+$("skinList").innerHTML=skins.map(k=>`<div class="tile"><h3>${k.emoji} ${k.name}</h3><p>${s.skin===k.emoji?"Equipado":k.price===0?"Disponível":"🪙 "+k.price}</p><button onclick="equip('${k.id}')">${s.skin===k.emoji?"Em uso":k.price===0||s.achievements.includes("skin_"+k.id)?"Equipar":"Desbloquear"}</button></div>`).join("")}
+function useItem(id){if(!s.inventory[id])return;if(id==="snack"){s.hunger=clamp(s.hunger+12);s.happy=clamp(s.happy+3)}if(id==="meal"){s.hunger=clamp(s.hunger+28);s.happy=clamp(s.happy+5)}s.inventory[id]--;xp(5);toast("Item utilizado!");render()}
+function equip(id){let k=skins.find(x=>x.id===id);if(!k)return;if(k.price>0&&!s.achievements.includes("skin_"+id)){if(s.coins<k.price)return toast("Estrelas insuficientes!");s.coins-=k.price;s.achievements.push("skin_"+id)}s.skin=k.emoji;toast("✨ Visual atualizado!");render()}
+function renderWorld(){$("worldList").innerHTML=places.map(p=>`<div class="tile"><h3>${p.emoji} ${p.name}</h3><p>${p.desc}</p><div class="price">Custo: ${p.cost} energia · Recompensa: 🪙 ${p.reward}</div><button onclick="visit('${p.id}')">Explorar</button></div>`).join("")}
+function visit(id){let p=places.find(x=>x.id===id);if(!p)return;if(s.energy<p.cost)return toast("Acrux precisa de mais energia para essa viagem.");s.energy-=p.cost;s.happy=clamp(s.happy+8);s.hunger=clamp(s.hunger-5);s.coins+=p.reward;s.visits.push(id);progress("explore");xp(18);s.diary="Explorei "+p.name+" e encontrei novas estrelas.";if(new Set(s.visits).size===places.length)unlock("traveler","Viajante das estrelas");toast(p.emoji+" Exploração concluída! +"+p.reward+" estrelas");render()}
+function renamePet(){let n=$("nameInput").value.trim();if(!n)return toast("Escolha um nome primeiro.");s.name=n.slice(0,18);s.diary="Meu nome é "+s.name+" e esse universo é nosso.";toast("Nome atualizado!");render()}
+function exportSave(){let blob=new Blob([JSON.stringify(s,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="acrux-save.json";a.click();URL.revokeObjectURL(a.href);toast("Backup exportado!")}
+function importSave(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);s={...fresh(),...d};render();toast("Progresso importado!")}catch(err){toast("Arquivo de save inválido.")}};r.readAsText(f);e.target.value=""}
+function resetGame(){if(!confirm("Tem certeza? Isso apaga o progresso salvo neste navegador."))return;s=fresh();render();toast("Um novo ciclo começou!")}
+function tick(){let now=Date.now(),elapsed=Math.min((now-(s.lastTick||now))/60000,720);if(elapsed>1){s.hunger=clamp(s.hunger-elapsed*.35);s.energy=clamp(s.energy-elapsed*.2);s.happy=clamp(s.happy-elapsed*.12);s.lastTick=now;render()}}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".section").forEach(x=>x.classList.toggle("active",x.id===b.dataset.tab))}));
+let elapsedDays=Math.floor((Date.now()-(s.lastDay||Date.now()))/86400000);if(elapsedDays>0){s.day+=elapsedDays;s.lastDay=Date.now();s.diary="Um novo dia começou. Que descoberta nos espera?"}
+tick();render();setInterval(tick,60000);
+</script>
+</body>
+</html>
